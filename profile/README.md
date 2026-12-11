@@ -17,7 +17,7 @@
 
 ## Latest Redaction News & Updates
 * **NEW:** Released [GroupDocs.Redaction for Python via .NET 26.11](https://releases.groupdocs.com/redaction/python-net/release-notes/) on [PyPI](https://pypi.org/project/groupdocs-redaction-net/), on the 26.10 engine and .NET 10: rasterized PDF output and image-area redaction now work on Linux and macOS with no `libgdiplus`, and OCR connectors, page previews, redaction callbacks and loggers are Python objects and functions.
-* Released [GroupDocs.Redaction.Mcp 26.9](https://www.nuget.org/packages/GroupDocs.Redaction.Mcp), an MCP server that lets AI agents (Claude, Cursor, GitHub Copilot) redact documents **locally**: files never leave your machine. [Get started](https://docs.groupdocs.com/redaction/mcp/).
+* Released [GroupDocs.Redaction.Mcp 26.9](https://www.nuget.org/packages/GroupDocs.Redaction.Mcp), an MCP server that lets AI agents (Claude, Cursor, GitHub Copilot) redact documents **locally**: files never leave your machine. [Get started](https://products.groupdocs.com/redaction/mcp/).
 * Published [GroupDocs.Redaction 26.10](https://www.nuget.org/packages/GroupDocs.Redaction/) for .NET on NuGet: builds for .NET 6, 8 and 10 on Windows, an evaluation mode of 25 documents per process, and patched cryptography packages.
 * Published GroupDocs.Redaction 26.10 for [Java](https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-redaction/26.10/) and for [Node.js via Java](https://www.npmjs.com/package/@groupdocs/groupdocs.redaction): OOXML compliance for Word documents, XLT, XLTX, XLTM and TAB spreadsheets, and custom handlers for page-area redaction.
 
@@ -104,7 +104,7 @@ dnx GroupDocs.Redaction.Mcp --yes
 > "Redact every phone number and e-mail address in contract.pdf."
 > "Remove the comments and the author from report.docx before I send it."
 
-📘 [MCP documentation](https://docs.groupdocs.com/redaction/mcp/) · 📦 [NuGet](https://www.nuget.org/packages/GroupDocs.Redaction.Mcp)
+🌐 [Product page](https://products.groupdocs.com/redaction/mcp/) · 📘 [MCP documentation](https://docs.groupdocs.com/redaction/mcp/) · 📦 [NuGet](https://www.nuget.org/packages/GroupDocs.Redaction.Mcp) · [All GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/)
 
 ### Business Use-Cases
 * **PII and PHI removal:** Share compliance-ready documents (GDPR, HIPAA, CCPA).
